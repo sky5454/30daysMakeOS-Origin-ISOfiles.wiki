@@ -11,7 +11,8 @@ DB 0xff
 
 <br/>
 The HEX data is as follow:  
-```hex
+
+```code
 0F  
 FF  
 0F 00  
